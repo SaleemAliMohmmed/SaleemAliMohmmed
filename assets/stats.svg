@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="840" height="128" viewBox="0 0 840 128" role="img" aria-label="6+ years teaching, 10+ projects shipped, 4 universities and institutes, 82% accuracy in published AI research"><title>6+ years teaching, 10+ projects shipped, 4 universities and institutes, 82% accuracy in published AI research</title>
+<style>
+svg { --bg1:#070d1a; --bg2:#0d1730; --card:#0f1a31; --card2:#12203c; --line:#1d2b4a;
+      --text:#e8eef8; --muted:#94a3c0; --dim:#64748b; --acc:#34d399; --acc2:#fbbf24;
+      --acc3:#60a5fa; --acc4:#f472b6; --chip:#132442; --chipt:#b9c7de; }
+@media (prefers-color-scheme: light) {
+  svg { --bg1:#ffffff; --bg2:#f1f6fb; --card:#f7f9fc; --card2:#eef3f9; --line:#d9e2ee;
+        --text:#0b1324; --muted:#4b5a74; --dim:#7a879c; --acc:#059669; --acc2:#b45309;
+        --acc3:#2563eb; --acc4:#db2777; --chip:#e9eff7; --chipt:#33415a; }
+}
+.bg1{fill:var(--bg1)} .card{fill:var(--card)} .card2{fill:var(--card2)}
+.line{stroke:var(--line)} .fline{fill:var(--line)}
+.t{fill:var(--text);font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .m{fill:var(--muted);font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif}
+.d{fill:var(--dim);font-family:ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace} .mono{font-family:ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace}
+.a{fill:var(--acc)} .a2{fill:var(--acc2)} .a3{fill:var(--acc3)} .a4{fill:var(--acc4)}
+.sa{stroke:var(--acc)} .sa2{stroke:var(--acc2)} .sa3{stroke:var(--acc3)} .sa4{stroke:var(--acc4)}
+.chip{fill:var(--chip)} .chipt{fill:var(--chipt);font-family:ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace}
+.s1{stop-color:var(--bg1)} .s2{stop-color:var(--bg2)}
+.ga{stop-color:var(--acc)} .gb{stop-color:var(--acc2)} .gc{stop-color:var(--acc3)}
+.b{font-weight:700} .sb{font-weight:600}
+.pulse{animation:pulse 2.2s ease-in-out infinite; transform-origin:center; transform-box:fill-box}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.9)}}
+.spin{animation:spin 18s linear infinite; transform-origin:center; transform-box:fill-box}
+@keyframes spin{to{transform:rotate(360deg)}}
+.fade{opacity:0;animation:fade .7s ease-out forwards}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.sweep{animation:sweep 6s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-300px)}60%,100%{transform:translateX(1200px)}}
+@media (prefers-reduced-motion: reduce){ .pulse,.spin,.sweep{animation:none} .fade{animation:none;opacity:1} }
+</style><g class="fade" style="animation-delay:0.0s"><rect x="0.5" y=".5" width="198.5" height="127" rx="16" class="card line" stroke-width="1"/><rect x="22.0" y="22" width="28" height="3" rx="1.5" class="a"/><text x="22.0" y="72" font-size="38" class="a b" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" letter-spacing="-1">6+</text><text x="22.0" y="96" font-size="13" class="m" >years teaching</text><text x="22.0" y="113" font-size="13" class="m" >programming</text></g><g class="fade" style="animation-delay:0.12s"><rect x="214.0" y=".5" width="198.5" height="127" rx="16" class="card line" stroke-width="1"/><rect x="235.5" y="22" width="28" height="3" rx="1.5" class="a3"/><text x="235.5" y="72" font-size="38" class="a3 b" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" letter-spacing="-1">10+</text><text x="235.5" y="96" font-size="13" class="m" >projects shipped</text><text x="235.5" y="113" font-size="13" class="m" >to production</text></g><g class="fade" style="animation-delay:0.24s"><rect x="427.5" y=".5" width="198.5" height="127" rx="16" class="card line" stroke-width="1"/><rect x="449.0" y="22" width="28" height="3" rx="1.5" class="a2"/><text x="449.0" y="72" font-size="38" class="a2 b" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" letter-spacing="-1">4</text><text x="449.0" y="96" font-size="13" class="m" >universities &amp;</text><text x="449.0" y="113" font-size="13" class="m" >institutes</text></g><g class="fade" style="animation-delay:0.36s"><rect x="641.0" y=".5" width="198.5" height="127" rx="16" class="card line" stroke-width="1"/><rect x="662.5" y="22" width="28" height="3" rx="1.5" class="a4"/><text x="662.5" y="72" font-size="38" class="a4 b" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" letter-spacing="-1">82%</text><text x="662.5" y="96" font-size="13" class="m" >accuracy in my</text><text x="662.5" y="113" font-size="13" class="m" >published AI paper</text></g></svg>
