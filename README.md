@@ -47,7 +47,11 @@
 </p>
 
 <p align="center">
-<img src="assets/proj-smart-assessment.svg" width="49%" alt="Smart Assessment and Learning Platform" />
+<a href="https://github.com/SaleemAliMohmmed/hadia-charity-platform"><img src="assets/featured-hadia.svg" width="100%" alt="Featured open-source project: Hadia charity cases and donations platform" /></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/SaleemAliMohmmed/smart-assessment-platform"><img src="assets/proj-smart-assessment.svg" width="49%" alt="Smart Assessment and Learning Platform" /></a>
 <img src="assets/proj-attendance.svg" width="49%" alt="Face-Recognition Attendance" />
 </p>
 <p align="center">
