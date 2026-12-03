@@ -43,6 +43,10 @@
 </p>
 
 <p align="center">
+<a href="https://github.com/SaleemAliMohmmed/certificate-verification-system"><img src="assets/featured-cert.svg" width="100%" alt="Featured open-source project: Certificate Verification System" /></a>
+</p>
+
+<p align="center">
 <img src="assets/proj-smart-assessment.svg" width="49%" alt="Smart Assessment and Learning Platform" />
 <img src="assets/proj-attendance.svg" width="49%" alt="Face-Recognition Attendance" />
 </p>
