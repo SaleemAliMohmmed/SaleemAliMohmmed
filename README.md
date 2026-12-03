@@ -51,6 +51,11 @@
 </p>
 
 <p align="center">
+<a href="https://saleemalimohmmed.github.io/saudi-governorates-map/"><img src="assets/featured-saudi-map.svg" width="100%" alt="Featured open-source project: Saudi governorates map quiz game (play live)" /></a>
+<br/><sub><a href="https://saleemalimohmmed.github.io/saudi-governorates-map/">▶ Play live</a> · <a href="https://github.com/SaleemAliMohmmed/saudi-governorates-map">Source code</a></sub>
+</p>
+
+<p align="center">
 <a href="https://github.com/SaleemAliMohmmed/smart-assessment-platform"><img src="assets/proj-smart-assessment.svg" width="49%" alt="Smart Assessment and Learning Platform" /></a>
 <img src="assets/proj-attendance.svg" width="49%" alt="Face-Recognition Attendance" />
 </p>
