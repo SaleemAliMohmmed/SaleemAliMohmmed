@@ -23,6 +23,10 @@
 </p>
 
 <p align="center">
+<a href="https://github.com/SaleemAliMohmmed/altahdir-attendance-system"><img src="assets/featured-altahdir.svg" width="100%" alt="Featured open-source project: Altahdir smart attendance and payroll system" /></a>
+</p>
+
+<p align="center">
 <a href="https://github.com/SaleemAliMohmmed/smart-clinic-platform"><img src="assets/featured-clinic.svg" width="100%" alt="Featured open-source project: Smart Clinic Platform" /></a>
 </p>
 
