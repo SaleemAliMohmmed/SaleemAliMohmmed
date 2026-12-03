@@ -23,6 +23,10 @@
 </p>
 
 <p align="center">
+<a href="https://github.com/SaleemAliMohmmed/smart-clinic-platform"><img src="assets/featured-clinic.svg" width="100%" alt="Featured open-source project: Smart Clinic Platform" /></a>
+</p>
+
+<p align="center">
 <a href="https://github.com/SaleemAliMohmmed/Secure-Patient-Appointment--Triage-Management-System"><img src="assets/featured-triage.svg" width="100%" alt="Featured open-source project: Secure Patient Appointment and Triage System" /></a>
 </p>
 

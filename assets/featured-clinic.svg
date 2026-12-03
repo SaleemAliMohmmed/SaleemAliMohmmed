@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="840" height="236" viewBox="0 0 840 236" role="img" aria-label="Featured open-source project: Smart Clinic Platform"><title>Featured open-source project: Smart Clinic Platform</title>
+<style>
+svg { --bg1:#070d1a; --bg2:#0d1730; --card:#0f1a31; --card2:#12203c; --line:#1d2b4a;
+      --text:#e8eef8; --muted:#94a3c0; --dim:#64748b; --acc:#34d399; --acc2:#fbbf24;
+      --acc3:#60a5fa; --acc4:#f472b6; --chip:#132442; --chipt:#b9c7de; }
+@media (prefers-color-scheme: light) {
+  svg { --bg1:#ffffff; --bg2:#f1f6fb; --card:#f7f9fc; --card2:#eef3f9; --line:#d9e2ee;
+        --text:#0b1324; --muted:#4b5a74; --dim:#7a879c; --acc:#059669; --acc2:#b45309;
+        --acc3:#2563eb; --acc4:#db2777; --chip:#e9eff7; --chipt:#33415a; }
+}
+.bg1{fill:var(--bg1)} .card{fill:var(--card)} .card2{fill:var(--card2)}
+.line{stroke:var(--line)} .fline{fill:var(--line)}
+.t{fill:var(--text);font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .m{fill:var(--muted);font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif}
+.d{fill:var(--dim);font-family:ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace} .mono{font-family:ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace}
+.a{fill:var(--acc)} .a2{fill:var(--acc2)} .a3{fill:var(--acc3)} .a4{fill:var(--acc4)}
+.sa{stroke:var(--acc)} .sa2{stroke:var(--acc2)} .sa3{stroke:var(--acc3)} .sa4{stroke:var(--acc4)}
+.chip{fill:var(--chip)} .chipt{fill:var(--chipt);font-family:ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace}
+.s1{stop-color:var(--bg1)} .s2{stop-color:var(--bg2)}
+.ga{stop-color:var(--acc)} .gb{stop-color:var(--acc2)} .gc{stop-color:var(--acc3)}
+.b{font-weight:700} .sb{font-weight:600}
+.pulse{animation:pulse 2.2s ease-in-out infinite; transform-origin:center; transform-box:fill-box}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.9)}}
+.spin{animation:spin 18s linear infinite; transform-origin:center; transform-box:fill-box}
+@keyframes spin{to{transform:rotate(360deg)}}
+.fade{opacity:0;animation:fade .7s ease-out forwards}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.sweep{animation:sweep 6s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-300px)}60%,100%{transform:translateX(1200px)}}
+@media (prefers-reduced-motion: reduce){ .pulse,.spin,.sweep{animation:none} .fade{animation:none;opacity:1} }
+</style><defs>
+<linearGradient id="fg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" class="gb" stop-opacity=".16"/><stop offset=".6" class="gc" stop-opacity=".04"/><stop offset="1" class="ga" stop-opacity="0"/></linearGradient>
+<linearGradient id="ftb" x1="0" x2="1"><stop offset="0" class="ga"/><stop offset=".5" class="gc"/><stop offset="1" class="gb"/></linearGradient>
+<clipPath id="fc"><rect width="840" height="236" rx="16"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="839" height="235" rx="16" class="card line" stroke-width="1"/>
+<g clip-path="url(#fc)"><rect width="840" height="236" fill="url(#fg)"/><rect width="840" height="3" fill="url(#ftb)"/></g>
+<rect x="28" y="24" width="138" height="24" rx="12" class="chip"/>
+<circle cx="44" cy="36" r="4" class="a pulse"/><circle cx="44" cy="36" r="4" class="a"/>
+<text x="56" y="40" font-size="10.5" class="a mono b" letter-spacing="1.6">OPEN SOURCE</text>
+<text x="180" y="40" font-size="11" class="d">FEATURED · VIEW CODE ↗</text>
+<text x="28" y="84" font-size="23" class="t b" >Smart Clinic Platform</text>
+<text x="28" y="112" font-size="13.5" class="m" >Multi-tenant SaaS that gives every clinic a branded site with an AI intake</text><text x="28" y="132" font-size="13.5" class="m" >assistant writing Arabic PDF reports, a chat assistant for each doctor,</text><text x="28" y="152" font-size="13.5" class="m" >and smile, skin &amp; health quizzes that turn visitors into leads.</text><rect x="28" y="180" width="84" height="22" rx="11.0" class="chip"/><text x="70.0" y="194.96" font-size="11" class="chipt" text-anchor="middle">Laravel 13</text><rect x="118" y="180" width="51" height="22" rx="11.0" class="chip"/><text x="143.5" y="194.96" font-size="11" class="chipt" text-anchor="middle">React</text><rect x="175" y="180" width="64" height="22" rx="11.0" class="chip"/><text x="207.0" y="194.96" font-size="11" class="chipt" text-anchor="middle">Inertia</text><rect x="245" y="180" width="77" height="22" rx="11.0" class="chip"/><text x="283.5" y="194.96" font-size="11" class="chipt" text-anchor="middle">Gemini AI</text><rect x="328" y="180" width="70" height="22" rx="11.0" class="chip"/><text x="363.0" y="194.96" font-size="11" class="chipt" text-anchor="middle">Tailwind</text><rect x="404" y="180" width="57" height="22" rx="11.0" class="chip"/><text x="432.5" y="194.96" font-size="11" class="chipt" text-anchor="middle">DomPDF</text><rect x="604" y="30" width="208" height="54" rx="12" class="card2 line" stroke-width="1"/><text x="622" y="66" font-size="24" class="a4 b" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">3</text><text x="700" y="63" font-size="12.5" class="m" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">clinic types</text><rect x="604" y="94" width="208" height="54" rx="12" class="card2 line" stroke-width="1"/><text x="622" y="130" font-size="24" class="a3 b" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">8</text><text x="700" y="127" font-size="12.5" class="m" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">AI &amp; lead tools</text><rect x="604" y="158" width="208" height="54" rx="12" class="card2 line" stroke-width="1"/><text x="622" y="194" font-size="24" class="a b" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">25</text><text x="700" y="191" font-size="12.5" class="m" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">tests passing</text></svg>
