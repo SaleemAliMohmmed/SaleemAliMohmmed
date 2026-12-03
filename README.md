@@ -35,6 +35,10 @@
 </p>
 
 <p align="center">
+<a href="https://github.com/SaleemAliMohmmed/educational_platform_api"><img src="assets/featured-edu.svg" width="100%" alt="Featured open-source project: Educational Platform API" /></a>
+</p>
+
+<p align="center">
 <img src="assets/proj-smart-assessment.svg" width="49%" alt="Smart Assessment and Learning Platform" />
 <img src="assets/proj-attendance.svg" width="49%" alt="Face-Recognition Attendance" />
 </p>
